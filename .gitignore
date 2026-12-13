@@ -1,0 +1,23 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+
+# Rust / Tauri
+src-tauri/target/
+
+# Built installers (publish these as a GitHub Release instead)
+dist/
+
+# Local data and app state
+*.db
+*.db-wal
+*.db-shm
+.freebuff/
+
+# OS
+.DS_Store
+Thumbs.db
